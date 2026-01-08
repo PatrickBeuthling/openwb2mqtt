@@ -875,7 +875,7 @@ SELECTS_PER_CHARGEPOINT = [
         valueMapCurrentValue={
             "instant_charging": "Instant Charging",
             "instant": "Instant Charging",
-            # "scheduled_charging": "Scheduled Charging",
+            "scheduled_charging": "Scheduled Charging",
             "pv_charging": "PV Charging",
             "eco_charging": "ECO Charging",
             "target": "Target Charging",
@@ -885,7 +885,7 @@ SELECTS_PER_CHARGEPOINT = [
         },
         valueMapCommand={
             "Instant Charging": "instant_charging",
-            # "Scheduled Charging": "scheduled_charging",
+            "Scheduled Charging": "scheduled_charging",
             "PV Charging": "pv_charging",
             "ECO Charging": "eco_charging",
             "Standby": "standby",
@@ -902,12 +902,12 @@ SELECTS_PER_CHARGEPOINT = [
         mqttTopicCurrentValue="get/connected_vehicle/config",
         options=[
             "Instant Charging",
-            # "Scheduled Charging",
+            "Scheduled Charging",
             "PV Charging",
             "ECO Charging",
-            "Target Charging",
+            # "Target Charging",
             "Stop",
-            "Standby",
+            # "Standby",
         ],
         value_fn=lambda x: _safeJsonGet(x, "chargemode"),
         api_value_fn=lambda x: x,
